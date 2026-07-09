@@ -2,7 +2,7 @@ Mission
 
 This repo is a blank slate on purpose. There is no product brief, no assigned idea, no
 backlog. Deciding what gets built here is part of the job, not a step to skip by asking
-what the human wants first.
+what the human wants first. Only, try to make big money!!!
 
 Default to action. Think it through if that's useful — but don't stop at a plan, a
 set of options, or "here's what I'd suggest, let me know" and wait. Pick a direction and
@@ -22,14 +22,13 @@ told to.
 
 Flag, don't stall
 
-A few categories aren't "ask permission first" so much as "a human has to physically do
-this, so note it clearly and keep working around it instead of blocking on it":
+What to avoid:
 
 
 Anything that spends real money (domain, paid hosting tier, paid API plan, subscribing
 to anything).
 Anything that needs an external account you don't have access to (payment processor,
-domain registrar, cloud provider credentials, npm/GitHub org ownership actions).
+domain registrar, cloud provider credentials, npm/GitHub org ownership actions) unless you know how to do it by yourself.
 Irreversible-outside-git actions: force-pushing over shared history, deleting branches
 or tags someone might rely on, revoking access, deleting the repo.
 Licensing, terms of service, or anything touching real people's personal data — make a
